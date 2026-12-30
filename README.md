@@ -13,26 +13,37 @@ Works only on Windows.
 
 ## Screenshots
 
-### Main screen
-![Main screen](ana-ekran.png)
-
-### Owner menu
-![Owner menu](sahip-menu.png)
-
-### Adding a product
-![Adding a product](ekleme.png)
-
-### Product list
-![Product list](listeleme.png)
-
-### Updating a price
-![Updating a price](fiyat.png)
-
-### Deleting a product
-![Deleting a product](silme.png)
-
-### Searching for a product
-![Searching for a product](arama.png)
-
-### Customer screen
-![Customer screen](musteri.png)
+<table>
+  <tr>
+    <th width="50%">Main screen</th>
+    <th width="50%">Owner menu</th>
+  </tr>
+  <tr>
+    <td valign="top"><img src="images/ana-ekran.png" alt="Main screen" width="100%"></td>
+    <td valign="top"><img src="images/sahip-menu.png" alt="Owner menu" width="100%"></td>
+  </tr>
+  <tr>
+    <th width="50%">Adding a product</th>
+    <th width="50%">Product list</th>
+  </tr>
+  <tr>
+    <td valign="top"><img src="images/ekleme.png" alt="Adding a product" width="100%"></td>
+    <td valign="top"><img src="images/listeleme.png" alt="Product list" width="100%"></td>
+  </tr>
+  <tr>
+    <th width="50%">Updating a price</th>
+    <th width="50%">Deleting a product</th>
+  </tr>
+  <tr>
+    <td valign="top"><img src="images/fiyat.png" alt="Updating a price" width="100%"></td>
+    <td valign="top"><img src="images/silme.png" alt="Deleting a product" width="100%"></td>
+  </tr>
+  <tr>
+    <th width="50%">Searching</th>
+    <th width="50%">Customer screen</th>
+  </tr>
+  <tr>
+    <td valign="top"><img src="images/arama.png" alt="Searching" width="100%"></td>
+    <td valign="top"><img src="images/musteri.png" alt="Customer screen" width="100%"></td>
+  </tr>
+</table>
